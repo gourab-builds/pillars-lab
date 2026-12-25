@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pillars-lab-gourab.pages.dev/sitemap.xml

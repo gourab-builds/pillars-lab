@@ -1,0 +1,14 @@
+.DS_Store
+.volume-generator
+__pycache__/
+node_modules/
+package-lock.json
+tests/*.png
+.nasa-generator
+assets/*.tmp
+source-data/*.tmp
+dist/
+.wrangler/
+assets/nebula.rgba
+assets/volume.json
+assets/nasa-volume.rgba.gz
